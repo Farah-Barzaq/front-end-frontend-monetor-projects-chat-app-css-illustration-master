@@ -1,0 +1,235 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  --White: hsl(0, 100%, 100%);
+  --light-Grayish-violet: hsl(270, 20%, 96%);
+  --dark-Purple: hsl(271, 36%, 24%);
+  --light-Pink: hsl(289, 100%, 72%);
+  --Pink: hsl(293, 100%, 63%);
+  --Purple: hsl(264, 100%, 61%);
+  --Purple-300: hsl(276, 100%, 81%);
+  --Purple-600: hsl(276, 55%, 52%);
+  --Gray-500: hsl(270, 7%, 64%);
+  --Gray-300: hsl(206, 6%, 79%);
+  --Purple-950: hsl(271, 36%, 24%);
+}
+body {
+  font-family: sans-serif;
+  position: relative;
+  margin-bottom: 50px;
+  overflow-x: hidden;
+}
+
+.main-container {
+    margin-bottom: 50px;
+
+}
+.bg-left,
+.bg-right {
+  position: absolute;
+  z-index: -1;
+  width: 35.5%;
+  height: 30em;
+  background-image: linear-gradient(var(--Purple), var(--Pink));
+}
+.bg-left {
+  left: -8em;
+  top: 0;
+  border-radius: 0 0 20em 20em;
+}
+.bg-right {
+  bottom: -8em;
+  right: -10em;
+  opacity: 0.09;
+  border-radius: 20em 20em 0 0;
+}
+
+.content-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 5rem;
+}
+
+.right-text {
+  max-width: 28.5em;
+}
+.right-text h1 {
+  color: var(--Purple-950);
+  font-weight: 400;
+  font-size: 2.4em;
+}
+
+.right-text p {
+  color: var(--Gray-500);
+  padding-top: 1rem;
+}
+
+.mobile {
+  width: 18em;
+  margin: 4em 2em 3em;
+  border-radius: 2em;
+  box-shadow: 1px 1px 5px #ccc;
+  border: 0.9em solid var(--White);
+  background-color: var(--White);
+  transition: 0.5s ease;
+}
+.mobile:hover {
+  transform: scale(1.1);
+}
+.mobile-header {
+  display: flex;
+  align-items: center;
+  padding: 1.5em 0.8em 0.2em;
+  gap: 0.5;
+  width: 16em;
+  background-image: linear-gradient(270deg, var(--Purple), var(--Pink));
+  border-radius: 1em 1em 0.5em 0.5em;
+  position: relative;
+}
+.info {
+  margin-left: 1em;
+}
+
+.header-dark {
+  position: absolute;
+  left: 25%;
+  width: 50%;
+  top: -1px;
+  height: 1em;
+  border-radius: 0 0 1em 1em;
+  background-color: var(--White);
+}
+.nav-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--White);
+}
+.avatar-img {
+  /**/
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--White);
+  border-radius: 50%;
+}
+.mobile-header h2 {
+  font-size: 1em;
+  color: var(--White);
+  font-weight: 400;
+}
+
+.mobile-header p {
+  font-size: 0.7em;
+  color: var(--Purple-300);
+}
+.nav-icon-dots {
+  margin-right: 0.3em;
+  margin-left: auto;
+  color: var(--White);
+}
+
+.mobile-chat {
+  background-color: var(--light-Grayish-violet);
+  border-radius: 0 0 1em 1em;
+  width: 16em;
+  padding: 0.7em;
+}
+
+.message {
+  max-width: 60%;
+  padding: 0.5em 0.6em;
+  font-size: 0.6em;
+  border-radius: 1em 1em 0.2em;
+  margin-top: 1em;
+}
+.first-msg,
+.second-msg,
+.sixth-msg {
+  background-color: hsl(286 48% 93% / 1);
+  color: var(--Purple-600);
+}
+.third-msg {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  margin-left: auto;
+}
+
+.third-msg img {
+  width: 4em;
+  height: 4em;
+  border-radius: 0.8em;
+  margin: 1em 0.5em 0 0;
+}
+.forth-msg,
+.fifth-msg {
+  margin: 0 0 1em auto;
+  background-color: var(--White);
+  border-radius: 1em 1em 0.2em 1em;
+  color: var(--Purple-600);
+  padding: 1em;
+}
+.walk-price {
+  display: flex;
+  align-items: center;
+  background-image: linear-gradient(var(--Pink), var(--Purple));
+  color: var(--White);
+  padding: 0.7em;
+  margin: 1em 0;
+}
+.radio-button {
+  margin: 0 0.5em 0 0;
+  width: 1.3em;
+  height: 1.3em;
+  border-radius: 50%;
+  border: 2px solid var(--light-Pink);
+}
+.price {
+  margin-left: 0.9em;
+  font-weight: 700;
+  font-size: 0.9em;
+}
+input {
+  height: 2.5em;
+  padding-left: 1em;
+  width: 100%;
+  border-radius: 2em;
+  border: none;
+  margin-top: 1em;
+}
+.input i {
+  background-color: black;
+  color: var(--White);
+  width: 2em;
+  height: 2em;
+  border-radius: 50%;
+  text-align: center;
+  align-content: center;
+  margin: 0.9em 0 0 -2em;
+}
+.input {
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 600px) {
+  .content-container {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 3rem;
+  }
+  .right-text {
+    text-align: center;
+    margin-bottom: 3em;
+  }
+  .bg-left {
+    left: -11rem;
+    width: 100%;
+  }
+  .bg-right {
+    display: none;
+  }
+}
